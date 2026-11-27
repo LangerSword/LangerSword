@@ -21,7 +21,7 @@ security roots. editorial eye. accuracy over speed.
 | project | what it does | stack |
 |---|---|---|
 | [gitone](https://github.com/LangerSword/gitone) · [live](https://gitone.langersword.in) | github profiles rendered as f1 driver cards. deterministic scoring, no model in the rating path. | typescript |
-| [forge](https://github.com/LangerSword/forge) · [live](https://web-langersword.vercel.app) | typed execution graph with a memory fabric. capabilities move only through an a/b gate. | python |
+| [hermes-klieg](https://github.com/LangerSword/hermes-klieg) | detached, artefact-verified render jobs across blender, houdini, nuke, c4d, after effects and resolve for hermes agent. | python |
 | [bahia-rosa](https://github.com/LangerSword/bahia-rosa) · [live](https://bahia.langersword.in) | in-browser portrait pipeline. segmentation, palette and compositor run locally. the photo never leaves the page. | typescript, mediapipe |
 | [razorpay-agent](https://github.com/LangerSword/razorpay-agent) · [live](https://razorpay-agent-three.vercel.app) | bounded merchant agent over acp with razorpay settlement. every action is gated and audited. | python |
 | [smelt](https://github.com/LangerSword/smelt) | oracle-first python to rust porting. speedup claims need a verified oracle. | python, rust |
