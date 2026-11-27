@@ -1,110 +1,45 @@
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                     HEADER                                -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-<img width="100%" src="https://github.com/user-attachments/assets/cc2ef335-8ecb-4510-8962-adc03ac2821b" alt="header"/>
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                      ABOUT                                 -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+<img width="100%" src="https://github.com/user-attachments/assets/cc2ef335-8ecb-4510-8962-adc03ac2821b" alt="lakshaya sharma header"/>
 
 <p align="center">
-  <em>ai infrastructure · harnesses · agents · evals · graphs · inference engineering</em>
+  <em>ai infrastructure · agent harnesses · evals · inference engineering</em>
 </p>
-
-<br/>
 
 ### what i do
 
-i build ai systems that reason — not just retrieve. the work lives in the seams: harnesses that hold models accountable, agents with bounded agency, evals that catch failure modes before they ship, inference engineering that makes it run where it matters.
+i build ai systems that reason from evidence. retrieval is the easy part. my work sits in the seams: harnesses that hold models accountable, agents with bounded agency, evals that catch failure modes before they ship, and inference paths that run where they matter.
 
-security roots. editorial eye. accuracy > speed.
+security roots. editorial eye. accuracy over speed.
 
-<br/>
+### stack
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                    TECH STACK                              -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+`python` `typescript` `rust` `c++` `go` `c` `bash` `lua`
 
-### 🛠️ stack
+`pytorch` `llama.cpp` `vllm` `opencv` `docker` `aws` `cloudflare` `linux`
 
-<table>
-<tr>
-<td><b>languages</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=python,c,rust,typescript,go,bash,lua&theme=dark" />
-</td>
-</tr>
-<tr>
-<td><b>ai / ml</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,scikitlearn&theme=dark" />
-</td>
-</tr>
-<tr>
-<td><b>local inference</b></td>
-<td>
-<img src="https://img.shields.io/badge/llama.cpp-000000?style=flat-square" />
-<img src="https://img.shields.io/badge/vLLM-000000?style=flat-square" />
-<img src="https://img.shields.io/badge/MediaPipe-000000?style=flat-square" />
-&nbsp;<img src="https://img.shields.io/badge/QLoRA%20·%20GGUF%20·%20SDXL-000000?style=flat-square" />
-</td>
-</tr>
-<tr>
-<td><b>infra / ops</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=linux,docker,git,github,githubactions,aws,cloudflare,vercel&theme=dark" />
-</td>
-</tr>
-<tr>
-<td><b>frontend / 3d</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwindcss,threejs,webassembly,html,css&theme=dark" />
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                     PROJECTS                               -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-### 🚀 recent work
+### selected work
 
 | project | what it does | stack |
 |---|---|---|
-| [**bahia-rosa**](https://github.com/LangerSword/bahia-rosa) · [live](https://bahia.langersword.in) | the city prints you — one photo in, a painted character portrait out, entirely in the browser: the segmentation, the palette, the compositor and the editor all run on the visitor's machine, and the photograph never leaves the page | `TypeScript` `React 19` `MediaPipe` `Unlayer` |
-| [**forge**](https://github.com/LangerSword/forge) · [live](https://web-langersword.vercel.app) | a commander agent with verified, cumulative learning — a typed execution graph, a memory fabric instead of raw transcripts, and capabilities promoted only through an A/B gate | `Python` `Multi-agent` `Evals` |
-| [**clusterbreak**](https://github.com/LangerSword/clusterbreak) · [live](https://clusterbreak.langersword.in) | build a rig, run a local model, break it on purpose — simulated tokens/s, TTFT and VRAM with causal postmortems, then real CloudFormation and STS provisioning on a g5 | `TypeScript` `AWS` `CloudFormation` |
-| [**razorpay-agent**](https://github.com/LangerSword/razorpay-agent) · [live](https://razorpay-agent-three.vercel.app) | a merchant-side agent that proposes offers to an autonomous buyer over ACP and settles them on Razorpay — every action bounded, gated and audited | `Python` `ACP` `Razorpay` |
-| **sword** <sub>private · in progress</sub> | a gpu-accelerated, agent-friendly terminal emulator — the VT parser is an enum dispatch over states, not `vte` | `Rust` `GPU` `VT` |
+| [gitone](https://github.com/LangerSword/gitone) · [live](https://gitone.langersword.in) | github profiles rendered as f1 driver cards. deterministic scoring, no model in the rating path. | typescript |
+| [forge](https://github.com/LangerSword/forge) · [live](https://web-langersword.vercel.app) | typed execution graph with a memory fabric. capabilities move only through an a/b gate. | python |
+| [bahia-rosa](https://github.com/LangerSword/bahia-rosa) · [live](https://bahia.langersword.in) | in-browser portrait pipeline. segmentation, palette and compositor run locally. the photo never leaves the page. | typescript, mediapipe |
+| [razorpay-agent](https://github.com/LangerSword/razorpay-agent) · [live](https://razorpay-agent-three.vercel.app) | bounded merchant agent over acp with razorpay settlement. every action is gated and audited. | python |
+| [smelt](https://github.com/LangerSword/smelt) | oracle-first python to rust porting. speedup claims need a verified oracle. | python, rust |
+| **sword** <sub>private, in progress</sub> | gpu terminal emulator with an enum-dispatched vt parser. | rust |
 
-<br/>
+### proof
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                  CONNECT                                   -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+as of 2026-11-27:
 
-### 📡 find me
+- 1,558 contributions in the last year, including 1,238 commits and 41 PR reviews.
+- 41 merged PRs, 19 open PRs, 29 authored issues.
+- 33 original public repos, 18 forks.
+- six live links in this profile checked 200.
 
-<div align="center">
+### how i work
 
-[![Website](https://img.shields.io/badge/langersword.in-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://langersword.in)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/langersword)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/langersword)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LangerSword)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lakshayasharma695@gmail.com)
+trace, reproduce, isolate, fix, verify. the test comes before the patch. when i touch a system, i read the current code, prove the failure, and leave the diff small enough to defend.
 
-</div>
+### find me
 
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                  SPACE SHOOTER                             -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-![space shooter](space-shooter.gif)
-
-</div>
+[website](https://langersword.in) · [linkedin](https://linkedin.com/in/langersword) · [x](https://x.com/langersword) · [github](https://github.com/LangerSword) · [email](mailto:lakshayasharma695@gmail.com)
