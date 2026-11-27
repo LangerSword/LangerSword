@@ -1,0 +1,84 @@
+name: profile metrics
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Update metric badges in profile README
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const owner = "LangerSword";
+            const repo = "LangerSword";
+            const user = "LangerSword";
+            const branch = "main";
+            const start = "<!-- metrics:start -->";
+            const end = "<!-- metrics:end -->";
+
+            const [mergedRes, closedRes, reviewData] = await Promise.all([
+              github.rest.search.issuesAndPullRequests({
+                q: `author:${user} is:pr is:merged`,
+                per_page: 1,
+              }),
+              github.rest.search.issuesAndPullRequests({
+                q: `author:${user} is:issue is:closed`,
+                per_page: 1,
+              }),
+              github.graphql(`
+                query {
+                  user(login: "${user}") {
+                    contributionsCollection {
+                      totalPullRequestReviewContributions
+                    }
+                  }
+                }
+              `),
+            ]);
+
+            const merged = mergedRes.data.total_count;
+            const closed = closedRes.data.total_count;
+            const reviews = reviewData.user.contributionsCollection.totalPullRequestReviewContributions;
+
+            const badges = [
+              `[![merged PRs](https://img.shields.io/badge/merged%20PRs-${merged}-2ea043?style=for-the-badge)](https://github.com/search?q=author%3A${user}+is%3Apr+is%3Amerged&type=pullrequests)`,
+              `[![issues closed](https://img.shields.io/badge/issues%20closed-${closed}-8250df?style=for-the-badge)](https://github.com/search?q=author%3A${user}+is%3Aissue+is%3Aclosed&type=issues)`,
+              `[![reviews / year](https://img.shields.io/badge/reviews%20%2F%20year-${reviews}-1f6feb?style=for-the-badge)](https://github.com/search?q=reviewed-by%3A${user}+is%3Apr&type=pullrequests)`,
+            ].join(" ");
+
+            const file = await github.rest.repos.getContent({ owner, repo, path: "README.md", ref: branch });
+            const current = Buffer.from(file.data.content, "base64").toString("utf8");
+            const startIndex = current.indexOf(start);
+            const endIndex = current.indexOf(end);
+            if (startIndex === -1 || endIndex === -1) {
+              throw new Error("README.md is missing metrics markers");
+            }
+
+            const next = [
+              current.slice(0, startIndex + start.length),
+              badges,
+              current.slice(endIndex),
+            ].join("\n");
+
+            if (next === current) {
+              core.info("Profile metrics unchanged");
+              return;
+            }
+
+            await github.rest.repos.createOrUpdateFileContents({
+              owner,
+              repo,
+              path: "README.md",
+              branch,
+              message: "chore: refresh profile metrics",
+              content: Buffer.from(next).toString("base64"),
+              sha: file.data.sha,
+            });
+            core.info(`Updated metrics: ${merged} merged PRs, ${closed} closed issues, ${reviews} reviews/year`);

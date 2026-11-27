@@ -48,6 +48,14 @@ trace, reproduce, isolate, fix, verify. the test comes before the patch. when i 
 
 <div align="center">
 
+<!-- metrics:start -->
+[![merged PRs](https://img.shields.io/badge/merged%20PRs-41-2ea043?style=for-the-badge)](https://github.com/search?q=author%3ALangerSword+is%3Apr+is%3Amerged&type=pullrequests) [![issues closed](https://img.shields.io/badge/issues%20closed-10-8250df?style=for-the-badge)](https://github.com/search?q=author%3ALangerSword+is%3Aissue+is%3Aclosed&type=issues) [![reviews / year](https://img.shields.io/badge/reviews%20%2F%20year-41-1f6feb?style=for-the-badge)](https://github.com/search?q=reviewed-by%3ALangerSword+is%3Apr&type=pullrequests)
+<!-- metrics:end -->
+
+</div>
+
+<div align="center">
+
 ![space shooter](space-shooter.gif)
 
 </div>
