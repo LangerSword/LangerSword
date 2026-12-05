@@ -41,7 +41,7 @@ trace, reproduce, isolate, fix, verify. i read the current code, prove the failu
 <div align="center">
 
 <!-- metrics:start -->
-[![merged PRs](https://img.shields.io/badge/merged%20PRs-49-2ea043?style=for-the-badge)](https://github.com/search?q=author%3ALangerSword+is%3Apr+is%3Amerged&type=pullrequests) [![issues closed](https://img.shields.io/badge/issues%20closed-12-8250df?style=for-the-badge)](https://github.com/search?q=author%3ALangerSword+is%3Aissue+is%3Aclosed&type=issues) [![reviews / year](https://img.shields.io/badge/reviews%20%2F%20year-42-1f6feb?style=for-the-badge)](https://github.com/search?q=reviewed-by%3ALangerSword+is%3Apr&type=pullrequests)
+[![merged PRs](https://img.shields.io/badge/merged%20PRs-50-2ea043?style=for-the-badge)](https://github.com/search?q=author%3ALangerSword+is%3Apr+is%3Amerged&type=pullrequests) [![issues closed](https://img.shields.io/badge/issues%20closed-12-8250df?style=for-the-badge)](https://github.com/search?q=author%3ALangerSword+is%3Aissue+is%3Aclosed&type=issues) [![reviews / year](https://img.shields.io/badge/reviews%20%2F%20year-42-1f6feb?style=for-the-badge)](https://github.com/search?q=reviewed-by%3ALangerSword+is%3Apr&type=pullrequests)
 <!-- metrics:end -->
 
 ![space shooter](space-shooter.gif)
