@@ -4,6 +4,12 @@
   <em>ai infrastructure · agent harnesses · evals · inference engineering</em>
 </p>
 
+<p align="center">
+  <a href="https://gitone.langersword.in/LangerSword">
+    <img width="560" src="https://gitone.langersword.in/api/licence/LangerSword" alt="LangerSword — GitOne driver licence"/>
+  </a>
+</p>
+
 ### what i build
 
 the unglamorous half of agent systems: the tools that let an agent touch a real machine, and the checks that stop it from claiming work it did not do. each project below started from a failure i hit, not from an idea i liked. i run [hermes agent](https://github.com/NousResearch/hermes-agent) every day, so most of it is plugins for the gaps i kept falling into.
